@@ -1,9 +1,7 @@
 # ERFAN HAYAVI
 
 <p align="center">
-  <a href="https://github.com/ERFAN11DC">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=8B0000&height=180&section=header&text=ERFAN%20HAYAVI&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=IT%20%7C%20Programmer%20%7C%20Cybersecurity%20Enthusiast&descAlignY=58&descSize=18" alt="ERFAN HAYAVI banner" />
-  </a>
+  <img src="./assets/erfan-banner.png" alt="ERFAN HAYAVI — IT, programming, Linux and cybersecurity" />
 </p>
 
 <p align="center">
@@ -16,7 +14,7 @@
 
 I’m **ERFAN HAYAVI**, an IT and programming enthusiast building my skills through hands-on projects, experimentation, and continuous learning.
 
-My profile is focused on programming, Linux, cybersecurity concepts, and practical technology projects. I’m currently building this space to document what I learn and the projects I create.
+My profile is focused on programming, Linux, cybersecurity concepts, and practical technology projects. I’m building this space to document what I learn and the projects I create.
 
 ## Current focus
 
@@ -31,7 +29,6 @@ My profile is focused on programming, Linux, cybersecurity concepts, and practic
 > Skill badges will be added here after the skills image is provided.
 
 <!--
-Example:
 ![Skills](./assets/skills.png)
 -->
 
@@ -48,11 +45,6 @@ Example:
 - LinkedIn: **Coming soon**
 - Personal website: **Coming soon**
 - Email: **erfanhayavi8@gmail.com**
-
-## Profile assets
-
-- Banner concept: [Open generated banner](https://www.canva.com/M/MAHc3tIdoFI?utm_source=OC-AaBlKrqBJJNF&utm_campaign=agent_connector_create_image_asset_opened)
-- Avatar concept: [Open generated avatar](https://www.canva.com/M/MAHc3l_gPGQ?utm_source=OC-AaBlKrqBJJNF&utm_campaign=agent_connector_create_image_asset_opened)
 
 ---
 
