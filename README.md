@@ -8,7 +8,7 @@
   </a>
   <img src="https://img.shields.io/badge/IT%20%26%20Programming-8B0000?style=for-the-badge&logo=codeforces&logoColor=white" alt="IT and Programming" />
   <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Cybersecurity-5B0A0A?style=for-the-badge&logo= kalilinux&logoColor=white" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Cybersecurity-5B0A0A?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Cybersecurity" />
 </p>
 
 <h1 align="center">ERFAN HAYAVI</h1>
