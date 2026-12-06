@@ -1,53 +1,91 @@
-# ERFAN HAYAVI
-
 <p align="center">
-  <img src="./assets/erfan-banner.png" alt="ERFAN HAYAVI — IT, programming, Linux and cybersecurity" />
+  <img src="./assets/erfan-banner.png" width="100%" alt="ERFAN HAYAVI — IT, Programming, Linux and Cybersecurity" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/ERFAN11DC"><img src="https://img.shields.io/badge/GitHub-ERFAN11DC-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Focus-IT%20%7C%20Programming-8B0000?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Environment-Linux-111111?style=for-the-badge&logo=linux" alt="Linux" />
+  <a href="https://github.com/ERFANHAYAVI">
+    <img src="https://img.shields.io/badge/GitHub-ERFANHAYAVI-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/IT%20%26%20Programming-8B0000?style=for-the-badge&logo=codeforces&logoColor=white" alt="IT and Programming" />
+  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Cybersecurity-5B0A0A?style=for-the-badge&logo= kalilinux&logoColor=white" alt="Cybersecurity" />
 </p>
+
+<h1 align="center">ERFAN HAYAVI</h1>
+
+<p align="center">
+  <b>IT Enthusiast · Programmer · Full-Stack & Mobile Developer</b><br/>
+  Building practical software, exploring Linux, and learning cybersecurity.
+</p>
+
+---
 
 ## About me
 
-I’m **ERFAN HAYAVI**, an IT and programming enthusiast building my skills through hands-on projects, experimentation, and continuous learning.
+I’m **ERFAN HAYAVI**, an IT and programming enthusiast focused on learning by building. I enjoy turning ideas into practical web and mobile applications while exploring backend systems, automation, Linux workflows, and cybersecurity concepts.
 
-My profile is focused on programming, Linux, cybersecurity concepts, and practical technology projects. I’m building this space to document what I learn and the projects I create.
+This profile is my technical workspace: a place to document what I learn, showcase projects, and share the systems I build.
 
-## Current focus
+## Tech stack
 
-- IT and software development
-- Programming fundamentals and practical applications
-- Linux and terminal-based workflows
-- Cybersecurity and ethical hacking concepts
-- Building, testing, and improving real projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,python,dart,flutter,kotlin,express,postgres,supabase,docker,git,github,linux&perline=9" alt="Technology stack" />
+</p>
 
-## Skills
+### Web development
 
-> Skill badges will be added here after the skills image is provided.
+HTML5 · CSS3 · JavaScript · React.js · Next.js · Node.js · TypeScript · REST API
 
-<!--
-![Skills](./assets/skills.png)
--->
+### Mobile development
+
+Flutter · React Native · Kotlin · Android Development · Dart
+
+### Backend, data and automation
+
+Node.js · Python · Express.js · Supabase · PostgreSQL · SQL · Database Design · API Development · Server Management · n8n · AI Integration · Workflow Automation
+
+## GitHub analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ERFANHAYAVI&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff3b3b&icon_color=8b5cf6&text_color=c9d1d9&ring_color=8b5cf6" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ERFANHAYAVI&hide_border=true&background=0d1117&ring=8b5cf6&fire=ff3b3b&currStreakLabel=ff3b3b&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ERFANHAYAVI&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=ff3b3b&area=true&hide_border=true" alt="Contribution activity graph" />
+</p>
 
 ## Featured projects
 
-> Projects will be added here as they are selected and documented.
+> Project cards will be added here as your best repositories are selected and documented.
 
-| Project | Description | Status |
-| --- | --- | --- |
-| Coming soon | A selected project will be added here | Planned |
+<p align="center">
+  <img src="https://placehold.co/600x180/0d1117/ff3b3b?text=ERFAN+HAYAVI+PROJECTS+COMING+SOON" alt="Projects coming soon" />
+</p>
+
+## Current direction
+
+- Building full-stack web and mobile applications
+- Strengthening backend and database architecture
+- Exploring AI integrations and workflow automation
+- Improving Linux and terminal-based development
+- Learning ethical hacking and cybersecurity foundations
 
 ## Connect
 
-- LinkedIn: **Coming soon**
-- Personal website: **Coming soon**
-- Email: **erfanhayavi8@gmail.com**
+<p align="center">
+  <a href="https://github.com/ERFANHAYAVI">
+    <img src="https://img.shields.io/badge/GitHub-ERFANHAYAVI-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="mailto:erfanhayavi8@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <!-- LinkedIn link will be added here -->
+  <!-- Personal website link will be added here -->
+</p>
 
 ---
 
 <p align="center">
-  <i>Always learning. Always building.</i>
+  <i>Build · Develop · Innovate</i>
 </p>
