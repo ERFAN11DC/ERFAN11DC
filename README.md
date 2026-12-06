@@ -55,6 +55,15 @@ Node.js · Python · Express.js · Supabase · PostgreSQL · SQL · Database Des
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ERFANHAYAVI&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=ff3b3b&area=true&hide_border=true" alt="Contribution activity graph" />
 </p>
 
+## Animated contribution graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ERFANHAYAVI/ERFANHAYAVI/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/ERFANHAYAVI/ERFANHAYAVI/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" />
+  </picture>
+</p>
+
 ## Featured projects
 
 > Project cards will be added here as your best repositories are selected and documented.
@@ -71,7 +80,7 @@ Node.js · Python · Express.js · Supabase · PostgreSQL · SQL · Database Des
 - Improving Linux and terminal-based development
 - Learning ethical hacking and cybersecurity foundations
 
-## Connect
+## Connect with me
 
 <p align="center">
   <a href="https://github.com/ERFANHAYAVI">
@@ -80,8 +89,9 @@ Node.js · Python · Express.js · Supabase · PostgreSQL · SQL · Database Des
   <a href="mailto:erfanhayavi8@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <!-- LinkedIn link will be added here -->
-  <!-- Personal website link will be added here -->
+  <!-- LinkedIn button will be added here -->
+  <!-- Personal website button will be added here -->
+  <!-- Instagram or YouTube button can be added here -->
 </p>
 
 ---
